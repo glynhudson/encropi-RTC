@@ -252,8 +252,17 @@ date
 
 `sudo systemctl status encropi-rtc.service`
 
-### Check timer is running 
+### Check timer is running
 
 `systemctl list-timers encropi-rtc.timer`
+
+### Re-enable NTP
+
+```
+sudo timedatectl set-ntp true
+timedatectl status
+```
+
+
 
 
